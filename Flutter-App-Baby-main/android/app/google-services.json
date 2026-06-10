@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "319618916859",
+    "project_id": "test-delete-53051",
+    "storage_bucket": "test-delete-53051.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319618916859:android:f25d247396bb2b6eda2b5e",
+        "android_client_info": {
+          "package_name": "com.example.testdelete"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319618916859-b856vp23effe429hl1hjqu8rqorr0uu1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.testdelete",
+            "certificate_hash": "1234567890abcdef1234567890abcdef12345678"
+          }
+        },
+        {
+          "client_id": "319618916859-unt74r92pcuh7l6dvu6m9qt26ufj0c69.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxZd2io4Bw5EO3JpilO1WOJU4ZI_9PyX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319618916859-unt74r92pcuh7l6dvu6m9qt26ufj0c69.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "319618916859-583dpm0ub9drvqp7amlp2h459o0ksi3t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.testDelete"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
